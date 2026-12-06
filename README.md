@@ -1,2 +1,7 @@
-# adins-tool-qr-generator
-QR Code &amp; Barcode Generator (tool) — Managed by Adins CMS Studio
+# QR Code & Barcode Generator
+
+- Type: `tool`
+- Slug: `qr-generator`
+- Current Version: `v1.0.0`
+
+Managed automatically via Adins CMS Studio.
