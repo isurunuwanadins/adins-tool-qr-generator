@@ -432,7 +432,7 @@ export default function QrGeneratorPage() {
   };
 
   return (
-    <div className="fixed inset-0 z-[90] w-screen h-screen overflow-hidden flex flex-col bg-[#F3F5F8] dark:bg-[#0B0F17] text-[#0F172A] dark:text-slate-100 transition-colors">
+    <div className="fixed inset-0 z-[90] w-full h-[100dvh] overflow-hidden flex flex-col bg-[#F3F5F8] dark:bg-[#0B0F17] text-[#0F172A] dark:text-slate-100 transition-colors">
       <input
         ref={decodeInputRef}
         type="file"
@@ -528,7 +528,7 @@ export default function QrGeneratorPage() {
       {/* MAIN WORKSPACE */}
       <div className="flex-1 flex min-h-0 overflow-hidden">
         {/* LEFT RAIL: QR TYPES & LOCAL SAVED */}
-        <aside className="w-[230px] shrink-0 bg-white dark:bg-[#111827] border-r border-[#E5E7EB] dark:border-slate-800 hidden md:flex flex-col overflow-hidden">
+        <aside className="hidden md:flex flex-col w-[230px] shrink-0 bg-white dark:bg-[#111827] border-r border-[#E5E7EB] dark:border-slate-800 hidden md:flex flex-col overflow-hidden">
           <div className="p-3 border-b border-[#E5E7EB] dark:border-slate-800">
             <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">QR Code Type</div>
             <div className="space-y-1">
